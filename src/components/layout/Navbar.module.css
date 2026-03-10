@@ -128,19 +128,22 @@
 
 /* Mobile menu */
 .mobileMenu {
-  display: none;
-  flex-direction: column;
-  gap: 4px;
-  padding: 12px 20px 20px;
-  background: var(--surface);
-  border-top: 1px solid var(--border);
-  max-height: 0;
   overflow: hidden;
+  max-height: 0;
   transition: max-height 0.4s var(--ease);
 }
 
 .mobileMenu.mobileOpen {
   max-height: 400px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+}
+
+.mobileInner {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 20px 20px;
 }
 
 .mobileLink {
@@ -157,7 +160,6 @@
 @media (max-width: 768px) {
   .nav { display: none; }
   .hamburger { display: flex; }
-  .mobileMenu { display: flex; }
   .logoName { display: none; }
   .actions > a { display: none; }
 }
