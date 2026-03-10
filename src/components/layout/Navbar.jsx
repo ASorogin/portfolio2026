@@ -71,7 +71,7 @@ export default function Navbar() {
           >
             {isDark ? '☀️' : '🌙'}
           </button>
-          <a href="public/alon_sorogin_cv.docx.pdf" download className="btn-primary" style={{ padding: '9px 20px', fontSize: '0.85rem' }}>
+          <a href="/alon_sorogin_cv.docx.pdf" download className="btn-primary" style={{ padding: '9px 20px', fontSize: '0.85rem' }}>
             Download CV
           </a>
           {/* Mobile hamburger */}

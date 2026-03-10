@@ -82,7 +82,7 @@ export default function Hero() {
             <a href="#projects" className="btn-primary">
               View My Work <FiArrowDown size={15} />
             </a>
-            <a href="public/alon_sorogin_cv.docx.pdf" download className="btn-outline">
+            <a href="/alon_sorogin_cv.docx.pdf" download className="btn-outline">
               Download CV <FiDownload size={15} />
             </a>
           </motion.div>
